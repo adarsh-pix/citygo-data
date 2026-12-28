@@ -31,6 +31,26 @@
   "kolkata": {
    "built": "2026-12-24T18:16:05.396Z",
    "bytes": 3532188
+  },
+  "chandigarh": {
+   "built": "2026-12-27T12:03:12.832Z",
+   "bytes": 122195
+  },
+  "gurugram": {
+   "built": "2026-12-27T12:03:12.996Z",
+   "bytes": 493483
+  },
+  "visakhapatnam": {
+   "built": "2026-12-27T12:03:15.021Z",
+   "bytes": 427856
+  },
+  "vijayawada": {
+   "built": "2026-12-27T12:03:17.064Z",
+   "bytes": 432663
+  },
+  "tirupati": {
+   "built": "2026-12-27T12:03:19.021Z",
+   "bytes": 70202
   }
  }
 }
